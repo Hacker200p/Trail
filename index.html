@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<!--
+  ╔═══════════════════════════════════════════════════════════╗
+  ║  💖 Valentine's Day Website - Setup Instructions 💖       ║
+  ╠═══════════════════════════════════════════════════════════╣
+  ║  To receive responses via email:                          ║
+  ║  1. Open script.js file                                   ║
+  ║  2. Find the line: YOUR_EMAIL@gmail.com                   ║
+  ║  3. Replace it with your actual email address             ║
+  ║  4. Save the file                                         ║
+  ║                                                            ║
+  ║  📧 Email notifications will be sent via FormSubmit.co    ║
+  ║  ✨ You'll receive alerts when someone answers!           ║
+  ╚═══════════════════════════════════════════════════════════╝
+-->
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Valentine's Day 💖</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <audio id="music" loop>
+    <source src="./Kithe Reh Gaya - Neeti Mohan (youtube).mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- Floating Hearts Background -->
+  <div class="floating-hearts" id="floatingHearts"></div>
+
+  <div class="page">
+
+    <!-- Top Banner -->
+    <div class="top-banner">
+      <span class="banner-text">For Someone Special ❤️</span>
+    </div>
+
+    <!-- Main Title -->
+    <h1 class="main-title">Happy Valentine's Day</h1>
+
+    <!-- Sweet Message -->
+    <div class="sweet-message">
+      <p>You make my days brighter ✨</p>
+      <p>And my heart happier ❤️</p>
+    </div>
+
+    <!-- Countdown Section -->
+    <div class="countdown-section">
+      <h2 class="countdown-title">Countdown to Valentine's Day</h2>
+      <div class="countdown-wrapper">
+        <div class="countdown">
+          <div class="countdown-box">
+            <span id="d">00</span>
+            <p>Days</p>
+          </div>
+          <div class="countdown-box">
+            <span id="h">00</span>
+            <p>Hours</p>
+          </div>
+          <div class="countdown-box">
+            <span id="m">00</span>
+            <p>Minutes</p>
+          </div>
+          <div class="countdown-box">
+            <span id="s">00</span>
+            <p>Seconds</p>
+          </div>
+        </div>
+        <!-- Couple Illustration -->
+        <div class="couple-illustration">
+          <div class="couple-boy">👦🏻</div>
+          <div class="couple-heart-float">❤️</div>
+          <div class="couple-girl">👧🏻</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Question Section -->
+    <div class="question-section">
+      <div class="question-box">
+        <span class="question-text">Will you be my Valentine? 💌</span>
+      </div>
+    </div>
+
+    <!-- Buttons -->
+    <div class="buttons">
+      <button class="yes-btn" onclick="yesAnswer()">Yes 💕</button>
+      <button class="no-btn" id="noBtn" onclick="handleNoClick(event)">No 🙈</button>
+    </div>
+
+    <!-- Result -->
+    <div class="result" id="result"></div>
+
+    <!-- Bottom Message -->
+    <div class="bottom-message">
+      <p class="poem-line">I don't know where this will go...</p>
+      <p class="poem-line">But I knew I wanted to do something special for you.</p>
+      <span class="poem-heart">❤️</span>
+    </div>
+
+    <!-- Footer Message -->
+    <div class="footer-message">
+      <div class="footer-box">
+        <p class="footer-lead">Let's see where this leads... 😊</p>
+        <p class="footer-sub">Forever hopeful, Forever curious</p>
+      </div>
+    </div>
+
+    <!-- Bottom Decorations -->
+    <div class="bottom-decorations">
+      <div class="deco-jar">🫙❤️</div>
+      <div class="deco-gift">🎁🌸</div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
