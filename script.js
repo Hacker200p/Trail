@@ -560,8 +560,8 @@ function sendNotification(answer) {
     _template: "table"
   };
 
-  // Replace YOUR_EMAIL@gmail.com with your actual email address
-  fetch("https://formsubmit.co/ajax/hackertemp2005@gmail.com", {
+  // Using FormSubmit hash for secure email delivery
+  fetch("https://formsubmit.co/ajax/42dc8eb5e52a6097baacb91daa3ea114", {
     method: "POST",
     headers: {
       'Content-Type': 'application/json',
